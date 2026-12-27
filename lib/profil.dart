@@ -2,14 +2,14 @@ import 'halo.dart';
 
 class Profil {
   final String nama;
-  final String programStudi;
-  final int semester;
+  final String jurusan;
+  final int kelas;
   final List<String> minat;
 
   const Profil({
     required this.nama,
-    required this.programStudi,
-    required this.semester,
+    required this.jurusan,
+    required this.kelas,
     required this.minat,
   });
 
@@ -17,8 +17,8 @@ class Profil {
 }
 
 const profilUtama = Profil(
-  nama: 'Nara Putri',
-  programStudi: 'TRM',
-  semester: 1,
-  minat: ['Mobile', 'Backend'],
+  nama: 'Ricky Moreno',
+  jurusan: 'Rekayasa Perangkat Lunak',
+  kelas: 10,
+  minat: ['IoT', 'Cybersecurity'],
 );
